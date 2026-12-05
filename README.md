@@ -8,9 +8,6 @@ A Windows-first desktop productivity tool. Hit `Ctrl + Space` and one input box 
 
 ## 界面预览 / Screenshots
 
-> 截图待补充，图片放进 `docs/screenshots/` 即按下列文件名显示。
-> Screenshots pending — drop images into `docs/screenshots/` with these names.
-
 | 主界面 / Home | 剪贴板 / Clipboard |
 | --- | --- |
 | ![主界面](docs/screenshots/home.png) | ![剪贴板](docs/screenshots/clipboard.png) |
