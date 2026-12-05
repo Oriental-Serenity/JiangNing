@@ -175,5 +175,9 @@ windows/      Windows runner and native icon extraction
 
 ## 许可证 / License
 
-尚未指定开源许可证，默认保留所有权利。如需他人复用，请先补充 `LICENSE` 文件。
-No open-source license is specified yet — all rights reserved. Add a `LICENSE` file before reuse.
+本项目采用 [MIT 许可证](LICENSE)，可自由使用、修改、分发与商用，保留版权声明即可。
+
+Released under the [MIT License](LICENSE) — free to use, modify, distribute and sell, provided the copyright notice is kept.
+
+字体与图标资源不受 MIT 覆盖，仍遵循各自原始许可。
+Bundled fonts and icon assets are not covered by the MIT license and remain under their original terms.
