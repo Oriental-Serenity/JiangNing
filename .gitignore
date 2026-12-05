@@ -1,0 +1,67 @@
+### 系统 / 编辑器 ###
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.log
+*.pyc
+*.class
+.history
+.atom/
+.buildlog/
+.svn/
+.swiftpm/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+### Flutter / Dart ###
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.widget_preview/
+migrate_working_dir/
+
+# 混淆与符号表产物
+app.*.symbols
+app.*.map.json
+*.symbols
+
+# 各平台临时生成目录
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+macos/Flutter/ephemeral/
+
+### Android ###
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+### 打包与发布产物 ###
+installer/
+release/
+dist/
+*.msix
+*.msi
+*.appx
+
+### 本地资料与临时脚本 ###
+参考/
+_patch_extractor.ps1
+_tmp/
+*.bak
+*.tmp
+*.orig
+*.rej

@@ -1,0 +1,95 @@
+name: apexfast
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 中文本地化（日期选择器等系统组件）
+  flutter_localizations:
+    sdk: flutter
+
+  # 窗口管理（无边框、自定义标题栏）
+  window_manager: ^0.4.3
+
+  # 全局热键（系统级快捷键）
+  hotkey_manager: ^0.1.8
+
+  # 屏幕信息获取（屏幕尺寸、缩放比例）
+  screen_retriever: ^0.2.0
+
+  # 本地键值持久化（最近使用记录）
+  shared_preferences: ^2.3.0
+
+  # 路径处理
+  path: ^1.9.0
+
+  # 备份完整性校验
+  crypto: ^3.0.7
+  uuid: ^3.0.7
+
+  # 汉字转拼音（拼音首字母搜索）
+  lpinyin: ^2.0.3
+
+  # 系统文件夹选择
+  file_selector: ^1.0.3
+
+  # Windows 内置浏览器（WebView2）
+  webview_windows: ^0.4.0
+
+  # Windows API 绑定（提取文件真实图标）
+  win32: ^5.5.0
+
+  # FFI 内存分配（calloc）
+  ffi: ^2.1.0
+
+  # Supabase 后端（用户认证 + 数据同步）
+  supabase_flutter: ^2.17.2
+  tray_manager: ^0.5.3
+
+  # 农历转换
+  lunar: ^1.0.5
+
+  # 日历组件（支持中文+农历自定义）
+  table_calendar: ^3.1.2
+
+  # 应用文档目录（本地 JSON 存储路径）
+  path_provider: ^2.1.0
+  connectivity_plus: ^6.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # 应用图标生成
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  windows:
+    generate: true
+    image_path: "assets/app_icon.png"
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/app_icon.png
+    - assets/app_icon.ico
+    - assets/tray_icon.png
+    - assets/cat/
+    - assets/icons/
+    - assets/sounds/rest_break.wav
+
+  fonts:
+    - family: MiSans
+      fonts:
+        - asset: assets/fonts/MiSansVF.ttf
